@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>This test case focuses on testing an invalid flow for the signup where the email alread existed on the data base and we need to confirm warning message </description>
+   <name>invalid flow for sign up</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6688a963-1cda-45ac-ac41-7f01059b2e71</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Purpose / Objective:&#xd;
+ *   Use the next row from a CSV (rotating each run) to fill only three fields&#xd;
+ *   on the SwiftAssess Signup page (Name, Email, Account Name), click &quot;Sign Up&quot;,&#xd;
+ *   and capture a screenshot of the resulting state.&#xd;
+ *&#xd;
+ * Verification:&#xd;
+ *   This script focuses on filling and clicking. It does not assert a success&#xd;
+ *   message because a production captcha may block submission. The screenshot&#xd;
+ *   serves as evidence of the post-click state for review.&#xd;
+ *&#xd;
+ * Data Source:&#xd;
+ *   Katalon Test Data object named 'Data Files/signup data unique'&#xd;
+ *   Expected CSV columns: 'Name', 'Email', 'Account Name' (fallback to cols 1..3)&#xd;
+ *&#xd;
+ * Rotation Logic:&#xd;
+ *   The script stores a 1-based row pointer at:&#xd;
+ *     &lt;project>/Data Files/.row_pointer.txt&#xd;
+ *   Each run consumes the current row, then advances the pointer (wraps around).&#xd;
+ *&#xd;
+ * Preconditions:&#xd;
+ *   - The Test Data object exists and contains at least 1 row.&#xd;
+ *   - The Signup page is reachable.&#xd;
+ *   - Locators below match the current DOM.&#xd;
+ *&#xd;
+ * Postconditions:&#xd;
+ *   - A screenshot is saved under &lt;project>/Screenshots (visible in Test Explorer after Refresh).&#xd;
+ *   - Browser is closed.</description>
+   <name>Multi data signup</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2b696422-0bac-40d6-8856-e200246b8c27</testCaseGuid>
+</TestCaseEntity>

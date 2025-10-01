@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>This test case focuses on testing if &quot;Try another word&quot; is working fine and making sure the word is changing for security reasons</description>
+   <name>Try Another word</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4c8ecec5-71e6-4501-b177-f70a8e4787a7</testCaseGuid>
+</TestCaseEntity>
